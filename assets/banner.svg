@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Wasif Ahmed, Laravel developer. Floor plan of the 8th-floor office he built as a 3D tour.">
+  <style>
+    text { font-family: Inter, 'Segoe UI', system-ui, -apple-system, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace; }
+    .name { font-size: 60px; font-weight: 500; fill: #ECEAE6; letter-spacing: -0.8px; }
+    .role { font-size: 22px; font-weight: 400; fill: #B9BCC4; }
+    .body { font-size: 17px; font-weight: 400; fill: #8B8F98; }
+    .meta { font-size: 13px; fill: #8B8F98; }
+    .tag  { font-size: 12px; fill: #E8512A; }
+  </style>
+  <clipPath id="r"><rect width="1200" height="340" rx="12"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="340" fill="#14161A"/>
+
+    <text class="mono meta" x="56" y="64">wasifahmed85</text>
+    <text class="name" x="56" y="132">Wasif Ahmed</text>
+    <text class="role" x="56" y="176">Laravel developer at MTS-Services</text>
+    <text class="body" x="56" y="226">PHP and Laravel on the server, React and Next.js</text>
+    <text class="body" x="56" y="252">in the browser. Three.js when it has to be walkable.</text>
+    <text class="mono meta" x="56" y="296">Bangladesh</text>
+
+    <g stroke="#ECEAE6" stroke-opacity="0.38" stroke-width="1" shape-rendering="crispEdges">
+      <rect x="835.6" y="104.6" width="85.3" height="21.3" fill="none"/>
+      <rect x="903.1" y="72.6" width="17.8" height="32" fill="none"/>
+      <rect x="835.6" y="125.9" width="85.3" height="37" fill="none"/>
+      <rect x="785.8" y="118.8" width="49.8" height="44.1" fill="none"/>
+      <rect x="640" y="118.8" width="145.8" height="44.1" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="640" y="69" width="195.6" height="49.8" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="640" y="27.8" width="81.8" height="41.2" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="721.8" y="27.8" width="53.3" height="41.2" fill="none"/>
+      <rect x="775.1" y="27.8" width="60.4" height="46.9" fill="none"/>
+      <rect x="770.1" y="162.9" width="64" height="51.9" fill="none"/>
+      <rect x="770.1" y="214.8" width="40.5" height="56.9" fill="none"/>
+      <rect x="770.1" y="271.7" width="40.5" height="40.5" fill="none"/>
+      <rect x="810.7" y="214.8" width="67.6" height="35.6" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="810.7" y="250.4" width="67.6" height="61.9" fill="none"/>
+      <rect x="834.1" y="162.9" width="86.8" height="51.9" fill="none"/>
+      <rect x="878.2" y="214.8" width="42.7" height="44.8" fill="none"/>
+      <rect x="878.2" y="259.6" width="42.7" height="29.9" fill="none"/>
+      <rect x="878.2" y="289.5" width="42.7" height="22.8" fill="none"/>
+      <rect x="920.9" y="72.6" width="231.1" height="206.2" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="920.9" y="278.8" width="17.8" height="33.4" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="903.1" y="27.8" width="53.3" height="44.8" fill="none"/>
+      <rect x="956.4" y="27.8" width="32" height="44.8" fill="none"/>
+      <rect x="988.4" y="27.8" width="78.2" height="44.8" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="1066.7" y="27.8" width="85.3" height="44.8" fill="none"/>
+      <rect x="938.7" y="278.8" width="46.2" height="33.4" fill="none"/>
+      <rect x="984.9" y="278.8" width="78.2" height="33.4" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="1063.1" y="278.8" width="88.9" height="33.4" fill="none"/>
+    </g>
+
+    <circle cx="878.2" cy="144.4" r="10" fill="none" stroke="#E8512A" stroke-opacity="0.5"/>
+    <circle cx="878.2" cy="144.4" r="4.5" fill="#E8512A"/>
+    <text class="mono tag" x="896.2" y="148.4" stroke="#14161A" stroke-width="4" paint-order="stroke">you are here</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="12" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>
