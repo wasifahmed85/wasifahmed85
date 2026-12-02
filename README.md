@@ -8,6 +8,10 @@ Lately I've also been building things for the browser with Three.js. The latest 
 
 [LinkedIn](https://www.linkedin.com/in/wasif-ahmedd/) · [Email](mailto:dev.wasifahemd@gmail.com) · [WhatsApp](https://wa.me/8801581088986)
 
+<a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://raw.githubusercontent.com/wasifahmed85/building-3d-tour/main/docs/screenshots/02-floor-overview.jpg" alt="The 8th floor of the office from above, rendered in the browser with Three.js" width="100%"></a>
+
+<sub>The 8th floor from above, rendered live in the browser. Click it to walk through.</sub>
+
 ## Projects
 
 ### Interactive 3D office tour
@@ -17,8 +21,6 @@ A third-person walkthrough of a real 8th-floor office, in the browser. A virtual
 Three.js, Rapier physics, GSAP, Vite, a small Node server, Docker on Coolify.
 
 [Live demo](https://officetour3d.maktechlaravel.cloud/) · [Source](https://github.com/wasifahmed85/building-3d-tour)
-
-<a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://raw.githubusercontent.com/wasifahmed85/building-3d-tour/main/docs/screenshots/05-operations-area.jpg" alt="The operations area in the 3D office tour" width="720"></a>
 
 ### Other repositories
 
