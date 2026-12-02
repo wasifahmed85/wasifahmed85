@@ -48,13 +48,15 @@ final class WasifAhmed extends Developer
 
 ### Interactive 3D office tour
 
-The plan at the top is this project. A third-person walkthrough of a real 8th-floor office, in the browser. A virtual receptionist answers in English or Bangla and can walk you to a room. Doors open as you approach, and there is a departments menu, a guided tour and an admin page for staff and visitor enquiries.
+The model at the top is this project. A third-person walkthrough of a real 8th-floor office, in the browser. A virtual receptionist answers in English or Bangla and can walk you to a room. Doors open as you approach, and there is a departments menu, a guided tour and an admin page for staff and visitor enquiries.
 
 Three.js, Rapier physics, GSAP, Vite, a small Node server, Docker on Coolify.
 
 [Live demo](https://officetour3d.maktechlaravel.cloud/) · [Source](https://github.com/wasifahmed85/building-3d-tour)
 
-<a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://raw.githubusercontent.com/wasifahmed85/building-3d-tour/main/docs/screenshots/05-operations-area.jpg" alt="The operations area in the 3D office tour" width="100%"></a>
+<a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://raw.githubusercontent.com/wasifahmed85/building-3d-tour/main/docs/screenshots/03-reception.jpg" alt="Reception, with the virtual receptionist" width="32%"></a>
+<a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://raw.githubusercontent.com/wasifahmed85/building-3d-tour/main/docs/screenshots/05-operations-area.jpg" alt="The operations area" width="32%"></a>
+<a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://raw.githubusercontent.com/wasifahmed85/building-3d-tour/main/docs/screenshots/06-meeting-room.jpg" alt="The meeting room" width="32%"></a>
 
 ### Other repositories
 
