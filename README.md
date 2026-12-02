@@ -196,12 +196,11 @@ Integrating OpenAI, Claude, and Google Gemini APIs, along with custom third-part
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=wasifahmed85&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wasifahmed85&layout=compact&theme=radical&hide_border=true&langs_count=8"/>
+<img height="180" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wasifahmed85&theme=radical"/>
+<img height="180" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wasifahmed85&theme=radical"/>
+<img height="180" alt="Top languages by repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wasifahmed85&theme=radical"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=wasifahmed85&theme=radical&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wasifahmed85&theme=radical&hide_border=true" width="100%"/>
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=wasifahmed85&theme=radical&hide_border=true" />
 
 </div>
 
