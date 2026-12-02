@@ -115,8 +115,9 @@ final class WasifAhmed extends Developer implements FullStackCapable
         <img src="https://img.shields.io/badge/Bootstrap_5.x-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
         <img src="https://img.shields.io/badge/GSAP_3.x-88CE02?style=flat-square&logo=greensock&logoColor=white"/>
         <img src="https://img.shields.io/badge/Shadcn/UI-000000?style=flat-square&logo=shadcnui&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
       </p>
-      <p align="center"><sub>Tailwind CSS 4.x · Bootstrap 5.x · GSAP 3.x & Framer Motion · Shadcn/UI · responsive design & cross-browser optimization</sub></p>
+      <p align="center"><sub>Tailwind CSS 4.x · Bootstrap 5.x · GSAP 3.x & Framer Motion · Shadcn/UI · Three.js (WebGL) 3D web experiences · responsive design & cross-browser optimization</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🗄️ Database & Storage</h3>
@@ -209,6 +210,24 @@ Integrating OpenAI, Claude, and Google Gemini APIs, along with custom third-part
 ## 🚀 Featured Projects
 
 <table align="center" width="100%">
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🏢 Interactive 3D Office Tour <sub>· newest</sub></h3>
+      <p>A browser-based, third-person walkthrough of a real 8th-floor office: a virtual receptionist (EN/বাংলা), seated employees, auto-opening doors, a departments menu and a guided tour. Built with Three.js and Rapier physics, with a small Node backend for the admin dashboard and visitor enquiries — containerised with Docker and deployed on Coolify.</p>
+      <a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://raw.githubusercontent.com/wasifahmed85/building-3d-tour/main/docs/screenshots/01-welcome.jpg" alt="Interactive 3D Office Tour — welcome screen" width="100%"/></a>
+      <br/>
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Rapier_Physics-FF6B00?style=flat-square"/>
+      <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      <br/>
+      <a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://img.shields.io/badge/Live_Demo-E8512A?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+      <a href="https://github.com/wasifahmed85/building-3d-tour"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>📧 Admin Layout — Email Verification</h3>
