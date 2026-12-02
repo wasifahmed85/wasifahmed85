@@ -8,7 +8,7 @@ Lately I've also been building things for the browser with Three.js. The latest 
 
 [LinkedIn](https://www.linkedin.com/in/wasif-ahmedd/) · [Email](mailto:dev.wasifahemd@gmail.com) · [WhatsApp](https://wa.me/8801581088986)
 
-<a href="https://officetour3d.maktechlaravel.cloud/"><img src="https://raw.githubusercontent.com/wasifahmed85/building-3d-tour/main/docs/screenshots/02-floor-overview.jpg" alt="The 8th floor of the office from above, rendered in the browser with Three.js" width="100%"></a>
+<a href="https://officetour3d.maktechlaravel.cloud/"><img src="assets/floor-overview.jpg" alt="The 8th floor of the office from above, rendered in the browser with Three.js" width="100%"></a>
 
 <sub>The 8th floor from above, rendered live in the browser. Click it to walk through.</sub>
 
