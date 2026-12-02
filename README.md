@@ -1,25 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D20,50:9333EA,100:6C3483&height=220&section=header&text=Wasif%20Ahmed&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Mid-Level%20Laravel%20Developer%20%7C%20PHP%20%7C%20React%20%7C%20Next.js%20%7C%20Inertia.js&descAlignY=58&descSize=18" width="100%"/>
-
-<a href="https://github.com/wasifahmed85">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Building+scalable+Laravel+applications;Engineering+modern+full-stack+solutions;Backend+today%2C+full-stack+tomorrow&font=Fira+Code&center=true&width=600&height=45&color=FF2D20&vCenter=true&size=20&pause=1200" />
-</a>
-
-</div>
+<img src="assets/header.svg" alt="Wasif Ahmed - Mid-Level Laravel Developer" width="100%"/>
 
 <br/>
 
-## 🧭 Quick Nav
+[![About](https://img.shields.io/badge/ABOUT-6D28D9?style=for-the-badge)](#-about-me)
+[![Tech Stack](https://img.shields.io/badge/TECH_STACK-6D28D9?style=for-the-badge)](#️-tech-stack)
+[![Approach](https://img.shields.io/badge/APPROACH-6D28D9?style=for-the-badge)](#-development-approach)
+[![Stats](https://img.shields.io/badge/GITHUB_STATS-6D28D9?style=for-the-badge)](#-github-analytics)
+[![Projects](https://img.shields.io/badge/PROJECTS-6D28D9?style=for-the-badge)](#-featured-projects)
+[![Contact](https://img.shields.io/badge/CONTACT-6D28D9?style=for-the-badge)](#-lets-connect)
 
-<div align="center">
-
-[![About](https://img.shields.io/badge/-About-FF2D20?style=for-the-badge)](#-about-me)
-[![Stack](https://img.shields.io/badge/-Tech_Stack-4B32C3?style=for-the-badge)](#️-tech-stack)
-[![Approach](https://img.shields.io/badge/-Approach-2E8B57?style=for-the-badge)](#-development-approach)
-[![Stats](https://img.shields.io/badge/-GitHub_Stats-6C3483?style=for-the-badge)](#-github-analytics)
-[![Projects](https://img.shields.io/badge/-Projects-2E8B57?style=for-the-badge)](#-featured-projects)
-[![Contact](https://img.shields.io/badge/-Contact-0A66C2?style=for-the-badge)](#-lets-connect)
+<sub>📍 Bangladesh &nbsp;·&nbsp; 💼 MTS-Services &nbsp;·&nbsp; 🌱 Now exploring: event-driven Laravel · Next.js architecture · AI integrations</sub>
 
 </div>
 
@@ -299,12 +291,10 @@ Integrating OpenAI, Claude, and Google Gemini APIs, along with custom third-part
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=wasifahmed85&color=FF2D20&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=wasifahmed85&color=6D28D9&style=for-the-badge)
 
 <br/>
 
-### *"Clean code, clean architecture, clean future."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C3483,50:9333EA,100:FF2D20&height=120&section=footer" width="100%"/>
+<img src="assets/footer.svg" alt="Clean code, clean architecture, clean future." width="100%"/>
 
 </div>
