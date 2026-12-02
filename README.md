@@ -32,7 +32,7 @@ final class WasifAhmed extends Developer
 
 ## Stack
 
-| | |
+| Area | Tools |
 |---|---|
 | Backend | PHP 8.4, Laravel 13, Livewire 3/4, Octane (FrankenPHP, RoadRunner), Sanctum, Passport, REST APIs, WebSockets, queues, events, Horizon, Telescope |
 | Frontend | React 19, Next.js 15/16 (SSR, SSG, Server Components), TypeScript, Inertia, Blade |
@@ -58,7 +58,7 @@ Three.js, Rapier physics, GSAP, Vite, a small Node server, Docker on Coolify.
 
 ### Other repositories
 
-| | |
+| Repository | About |
 |---|---|
 | [admin-layout-email-verification](https://github.com/wasifahmed85/admin-layout-email-verification) | Laravel admin starter with email verification |
 | [admin-layout-mail-otp](https://github.com/wasifahmed85/admin-layout-mail-otp) | Laravel admin starter that signs in with a one-time code by email |
