@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Wasif Ahmed, Laravel developer. Floor plan of the 8th-floor office he built as a 3D tour." width="100%">
+<img src="assets/banner-iso.svg" alt="Wasif Ahmed, Laravel developer. Floor plan of the 8th-floor office he built as a 3D tour." width="100%">
 
 [About](#about) · [Stack](#stack) · [Projects](#projects) · [Contact](#contact)
 
